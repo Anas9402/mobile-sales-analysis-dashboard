@@ -1,6 +1,5 @@
 # mobile-sales-analysis-dashboard
 Interactive mobile sales analysis dashboard built using Power BI.
-# Mobile Sales Analysis Dashboard
 
 ## Overview
 This project is an interactive Power BI dashboard created to analyze mobile sales data and generate business insights.
